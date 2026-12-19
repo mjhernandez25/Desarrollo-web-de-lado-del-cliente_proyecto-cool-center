@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cool Center</title>
+<meta name="prototipo" content="Prototipo de tienda en línea Coolcenter">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#inicio">❄ Cool Center</a>
+  <nav id="nav" hidden>
+    <a href="#inventario">Ver inventario</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#carrito">Carrito (<span id="cuenta">0</span>)</a>
+    <button id="salir" class="sec">Salir</button>
+  </nav>
+</header>
+<main>
+  <section id="login" class="caja" hidden>
+    <h1>Iniciar sesión</h1>
+    <form id="fLogin">
+      <label>Correo<input type="email" name="email" required autocomplete="username"></label>
+      <label>Contraseña<input type="password" name="password" required autocomplete="current-password"></label>
+      <p class="error" id="eLogin" role="alert"></p>
+      <button>Entrar</button>
+    </form>
+    <p>¿No tienes cuenta? <a href="#registro">Regístrate</a></p>
+  </section>
+
+  <section id="registro" class="caja" hidden>
+    <h1>Registro</h1>
+    <form id="fRegistro">
+      <label>Nombre completo<input name="nombre" required></label>
+      <label>Correo<input type="email" name="email" required></label>
+      <label>Teléfono<input type="tel" name="telefono" pattern="[0-9]{10}" title="10 dígitos" required></label>
+      <label>Contraseña (mínimo 8)<input type="password" name="password" minlength="8" required autocomplete="new-password"></label>
+      <label>Confirmar contraseña<input type="password" name="confirmar" minlength="8" required autocomplete="new-password"></label>
+      <p class="error" id="eRegistro" role="alert"></p>
+      <button>Registrarse</button>
+    </form>
+    <p>¿Ya tienes cuenta? <a href="#login">Inicia sesión</a></p>
+  </section>
+
+  <section id="inicio" hidden>
+    <div class="hero">
+      <h1 id="saludo">Bienvenido</h1>
+      <p>Aire acondicionado, ventilación y refrigeración para tu casa o negocio.</p>
+      <a class="btn" href="#inventario">Ver inventario</a>
+      <a class="btn sec" href="#contacto">Contacto</a>
+    </div>
+  </section>
+
+  <section id="inventario" hidden>
+    <h1>Inventario</h1>
+    <div class="filtros">
+      <input type="search" id="buscar" placeholder="Buscar por nombre, marca o categoría" aria-label="Buscar productos">
+      <select id="categoria" aria-label="Categoría"><option value="">Todas las categorías</option></select>
+    </div>
+    <p id="estado" aria-live="polite"></p>
+    <div id="lista" class="rejilla"></div>
+  </section>
+
+  <section id="contacto" class="caja" hidden>
+    <h1>Contacto</h1>
+    <div id="ficha"></div>
+    <form id="fContacto">
+      <label>Nombre<input name="nombre" required></label>
+      <label>Correo<input type="email" name="email" required></label>
+      <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+      <p class="ok" id="okContacto" role="status"></p>
+      <button>Enviar mensaje</button>
+    </form>
+  </section>
+
+  <section id="carrito" hidden>
+    <h1>Tu carrito</h1>
+    <div id="items"></div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

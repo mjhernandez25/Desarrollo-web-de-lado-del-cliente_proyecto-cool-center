@@ -1,0 +1,23 @@
+{"campos":["nombre","categoria","icono","precio","marca","modelo","capacidad","potencia","voltaje","color","garantia","stock"],
+"filas":[
+["Minisplit 1 tonelada","Aire acondicionado","img/min_1_ton.png",7499,"Polar","MS-12","12,000 BTU","1,100 W","115 V","Blanco","1 año",12],
+["Minisplit Inverter 1.5 t","Aire acondicionado","img/min_1.5_inv_t.png",11299,"Brisa","INV-18","18,000 BTU","1,500 W","220 V","Blanco","5 años",8],
+["Minisplit Inverter 2 t","Aire acondicionado","img/min_2_inv_t.png",14999,"Nórdica","INV-24","24,000 BTU","2,100 W","220 V","Blanco","5 años",6],
+["Aire de ventana","Aire acondicionado","img/win_air.png",6299,"Polar","VT-12","12,000 BTU","1,200 W","115 V","Gris","1 año",9],
+["Aire portátil","Aire acondicionado","img/portable_air.png",5899,"Brisa","PT-10","10,000 BTU","950 W","115 V","Negro","1 año",10],
+["Ventilador de pedestal","Ventilación","img/vent_ped.png",899,"Brisa","VP-18","18 pulgadas","70 W","127 V","Negro","1 año",30],
+["Ventilador de torre","Ventilación","img/tower_vent.png",1499,"Nórdica","TR-36","36 pulgadas","60 W","127 V","Plata","1 año",18],
+["Ventilador de techo","Ventilación","img/ceiling_vent.png",1899,"Polar","TC-52","52 pulgadas","75 W","127 V","Madera","2 años",14],
+["Ventilador industrial","Ventilación","img/ind_vent.png",2299,"Titán","IND-30","30 pulgadas","250 W","127 V","Negro","1 año",7],
+["Extractor de aire","Ventilación","img/air_extractor.png",649,"Titán","EX-10","10 pulgadas","40 W","127 V","Blanco","1 año",25],
+["Enfriador evaporativo","Enfriadores","img/cooler.png",3999,"Brisa","EV-60","60 litros","200 W","127 V","Blanco","1 año",11],
+["Cooler de ventana","Enfriadores","img/win_cooler.png",5499,"Titán","CW-4500","4,500 pcm","560 W","127 V","Beige","2 años",5],
+["Refrigerador 11 pies","Refrigeración","img/ref_11.png",9299,"Nórdica","RF-11","11 pies³","130 W","127 V","Acero","1 año",8],
+["Frigobar","Refrigeración","img/frigobar.png",3299,"Polar","FB-4","4 pies³","85 W","127 V","Negro","1 año",15],
+["Congelador horizontal","Refrigeración","img/freezer.png",7899,"Titán","CH-9","9 pies³","180 W","127 V","Blanco","2 años",6],
+["Enfriador de bebidas","Refrigeración","img/drink_freezer.png",10499,"Titán","EB-12","12 pies³","300 W","127 V","Negro","2 años",4],
+["Máquina de hielo","Refrigeración","img/ice_machine.png",2999,"Polar","MH-12","12 kg por día","120 W","127 V","Plata","1 año",13],
+["Dispensador de agua","Refrigeración","img/water_disp.png",2799,"Brisa","DA-2","Garrafón 20 L","580 W","127 V","Blanco","1 año",16],
+["Deshumidificador","Calidad del aire","img/des_hum.png",4299,"Nórdica","DH-20","20 L por día","300 W","127 V","Blanco","1 año",9],
+["Purificador de aire","Calidad del aire","img/pur_air.png",2599,"Nórdica","PU-30","30 m²","45 W","127 V","Blanco","1 año",20]
+]}
